@@ -1,0 +1,58 @@
+# C/C++ compilation outputs
+*.o
+*.obj
+*.exe
+a.out
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.idb
+*.exp
+
+# Build directories and coverage files
+build/
+bin/
+out/
+cmake-build-*/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# Local IDE and Obsidian settings
+.vscode/
+.idea/
+.vs/
+.obsidian/
+.trash/
+*.code-workspace
+
+# OS metadata and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+.ssh/
+secrets/
